@@ -11,5 +11,5 @@
   
 `</body>`  
 `</html>`  
-4、打开任意浏览器，地址栏输入“localhost/index.php”（localhost后可能需要接端口，也可能不需要，看个人情况）
+4、打开任意浏览器，地址栏输入“localhost/index.php”（localhost后可能需要接端口，也可能不需要，看个人情况）  
 5、回车看结果
